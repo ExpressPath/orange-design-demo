@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="ja" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>みんなの食堂 オレンジテーブル（非公式のデザイン提案）</title>
+<meta name="description" content="オレンジタウンのカフェ＆レストラン「オレンジテーブル」の公式情報と写真をもとにした、非公式のデザイン提案（デモ）です。お店とは関係ありません。">
+<meta name="theme-color" content="#ec6f1c">
+<link rel="preload" as="image" href="img/hall.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Murecho:wght@400;500;700&family=Yusei+Magic&display=swap">
+<script>document.documentElement.className = "js";</script>
+<style>
+:root{
+  --cr:#fff7ea;--cr2:#fdebd3;--or:#ec6f1c;--orD:#c85710;--yel:#f6c445;--leaf:#6f9f52;--ink:#3a2a1f;--mut:#7a6656;--line:#ecd8bf;
+  --f-hd:"Yusei Magic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;
+  --f-tx:"Murecho","Hiragino Sans","Yu Gothic",sans-serif;
+  --f-la:"Caveat","Comic Sans MS",cursive;
+  --hd:70px;--pad:max(20px,5vw);--max:1180px;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:var(--hd)}
+body{margin:0;background:var(--cr);color:var(--ink);font-family:var(--f-tx);font-size:16px;line-height:1.95;letter-spacing:.04em;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--yel);outline-offset:3px}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(var(--pad),env(safe-area-inset-right))}
+.sec{padding-block:clamp(80px,10vw,140px)}
+.w{display:inline-block;white-space:nowrap}
+.lab{font-family:var(--f-la);font-weight:700;font-size:clamp(1.5rem,2.4vw,1.9rem);color:var(--or);margin:0 0 .2rem;line-height:1.2;transform:rotate(-3deg);transform-origin:left;display:inline-block}
+.h2{font-family:var(--f-hd);font-weight:400;font-size:clamp(1.7rem,3.4vw,2.5rem);line-height:1.55;letter-spacing:.06em;margin:0;text-wrap:balance}
+.h2 .ch{display:inline-block}
+.lead{color:var(--mut);margin:1.1rem 0 0;max-width:36em}
+.yen{font-family:var(--f-la);font-weight:700;font-size:1.5em;line-height:1;letter-spacing:.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.6em;min-height:56px;padding:0 1.6em;border:2px solid var(--ink);border-radius:6px;background:var(--cr);color:var(--ink);text-decoration:none;font-weight:700;letter-spacing:.06em;box-shadow:3px 3px 0 var(--ink);transition:transform .2s,box-shadow .2s}
+@media (hover:hover){.btn:hover{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--ink)}}
+.btn.o{background:var(--or);color:#fff}
+.btn svg{width:18px;height:18px;flex:none}
+
+/* header */
+.hd{position:fixed;inset:0 0 auto;z-index:50;height:calc(var(--hd) + env(safe-area-inset-top,0px));padding-top:env(safe-area-inset-top,0px);transition:background .3s,box-shadow .3s}
+.hd.sc{background:rgba(255,247,234,.95);box-shadow:0 2px 0 var(--line)}
+.hd-in{height:var(--hd);display:flex;align-items:center;gap:1.6rem;max-width:1440px;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.logo{text-decoration:none;display:flex;align-items:center;gap:.6rem;margin-right:auto;line-height:1}
+.logo i{width:34px;height:34px;border-radius:50%;background:var(--or);position:relative;flex:none}
+.logo i::after{content:"";position:absolute;right:-3px;top:-5px;width:16px;height:10px;border-radius:0 100% 0 100%;background:var(--leaf)}
+.logo b{font-family:var(--f-la);font-weight:700;font-size:1.9rem;letter-spacing:.01em;display:block}
+.logo small{display:block;font-size:.66rem;color:var(--mut);letter-spacing:.2em;margin-top:.1rem}
+.hd.top .logo b,.hd.top .logo small{color:#fff}
+.hd.top .burger i{background:#fff}
+.hd.top .htel{color:#fff}
+.hd-l{display:flex;gap:1.5rem;font-size:.88rem;font-weight:500}
+.hd-l a{text-decoration:none}
+.hd.top .hd-l a{color:#fff}
+@media (hover:hover){.hd-l a:hover{text-decoration:underline wavy var(--yel) 2px;text-underline-offset:6px}}
+.htel{text-decoration:none;font-weight:700;letter-spacing:.04em;white-space:nowrap;font-size:1rem}
+.burger{width:48px;height:48px;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.burger i{display:block;width:26px;height:3px;border-radius:3px;background:var(--ink);transition:background .3s}
+@media (max-width:1080px){.hd-l{display:none}}
+@media (max-width:560px){.htel{display:none}}
+
+/* menu: an orange sheet drops down */
+.np{position:fixed;inset:0;z-index:80;visibility:hidden;transition:visibility 0s .6s}
+.np.open{visibility:visible;transition:none}
+.np-bg{position:absolute;inset:0;background:var(--or);clip-path:circle(0 at calc(100% - 44px) 35px);transition:clip-path .6s cubic-bezier(.7,0,.2,1)}
+.np.open .np-bg{clip-path:circle(150% at calc(100% - 44px) 35px)}
+.np-in{position:relative;height:100%;overflow-y:auto;color:#fff;opacity:0;transition:opacity .25s;display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+.np.open .np-in{opacity:1;transition:opacity .4s .3s}
+.np-top{height:var(--hd);flex:none;display:flex;align-items:center;justify-content:space-between;max-width:1440px;width:100%;margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left));padding-right:max(calc(var(--pad) - 10px),env(safe-area-inset-right))}
+.np-top b{font-family:var(--f-la);font-size:1.9rem}
+.np-x{width:48px;height:48px;border:0;background:none;cursor:pointer;position:relative}
+.np-x::before,.np-x::after{content:"";position:absolute;left:11px;top:22px;width:26px;height:3px;border-radius:3px;background:#fff;transform:rotate(45deg)}
+.np-x::after{transform:rotate(-45deg)}
+.np .wrap{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:20px 60px;align-content:center;width:100%;padding-block:16px 40px}
+.np ul{list-style:none;margin:0;padding:0}
+.np li a{display:flex;align-items:baseline;gap:1rem;padding:.6rem 0;text-decoration:none;font-family:var(--f-hd);font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.np li a small{font-family:var(--f-la);font-size:1.1rem;color:var(--cr2)}
+.np-info{align-self:center;border-top:2px dashed rgba(255,255,255,.5);padding-top:1.2rem}
+.np-info p{margin:0 0 .4rem}
+.np-info a{font-family:var(--f-la);font-size:2.2rem;text-decoration:none;font-weight:700}
+@media (max-width:720px){.np .wrap{grid-template-columns:1fr;align-content:start}}
+
+/* hero: orange stage, photos glide sideways with neighbours peeking */
+.hero{background:var(--or);color:#fff;padding-top:calc(var(--hd) + clamp(20px,4vw,48px));padding-bottom:clamp(40px,6vw,80px);overflow:hidden;position:relative}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:28px;background:radial-gradient(circle at 14px -4px,transparent 15px,var(--cr) 16px) 0 0/28px 28px repeat-x}
+.hero-t{text-align:center;position:relative;z-index:1}
+.hero-t .k{font-family:var(--f-la);font-weight:700;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--yel);margin:0;transform:rotate(-3deg);display:inline-block}
+.h1{font-family:var(--f-hd);font-weight:400;font-size:clamp(2.1rem,5.6vw,4.2rem);line-height:1.35;letter-spacing:.06em;margin:.2rem 0 0}
+.h1 .ch{display:inline-block}
+.hero-t p.s{margin:.8rem auto 0;max-width:30em;font-size:.95rem;color:#ffe9d6}
+.car{margin-top:clamp(28px,4vw,48px);position:relative}
+.car-t{display:flex;gap:clamp(14px,2vw,26px);will-change:transform}
+.car figure{flex:0 0 min(62vw,780px);margin:0;position:relative}
+.car .ph{aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--orD);border:5px solid #fff;transform:rotate(var(--r,0deg));transition:transform .6s}
+.car img{width:100%;height:100%;object-fit:cover}
+.car figcaption{position:absolute;left:18px;bottom:-14px;background:var(--yel);color:var(--ink);font-weight:700;font-size:.85rem;padding:.2em .8em;border-radius:4px;transform:rotate(-2deg)}
+.car-ctl{display:flex;justify-content:center;gap:12px;margin-top:34px}
+.car-ctl button{width:48px;height:48px;border-radius:50%;border:2px solid #fff;background:none;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background .3s,color .3s}
+@media (hover:hover){.car-ctl button:hover{background:#fff;color:var(--or)}}
+.car-ctl svg{width:18px;height:18px}
+@media (min-width:761px){.car figure{flex-basis:min(50vw,680px)}.car .ph{aspect-ratio:16/9}}
+@media (max-width:760px){.car figure{flex-basis:80vw}.car .ph{aspect-ratio:4/3}}
+
+/* today sign */
+.today{display:inline-flex;align-items:center;gap:.8rem;margin-top:1.2rem;background:#fff;color:var(--ink);border-radius:8px;padding:.5rem 1.1rem;font-weight:700;font-size:.92rem;box-shadow:3px 3px 0 var(--orD)}
+.today i{width:10px;height:10px;border-radius:50%;background:var(--leaf);box-shadow:0 0 0 4px rgba(111,159,82,.25);flex:none}
+.today.off i{background:#c0563a;box-shadow:0 0 0 4px rgba(192,86,58,.2)}
+
+/* intro */
+.in-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);align-items:center}
+.in-ph{position:relative}
+.in-ph .a{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.in-ph .b{position:absolute;right:-4%;bottom:-12%;width:46%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;border:5px solid var(--cr);transform:rotate(3deg)}
+.big-q{font-family:var(--f-hd);font-size:clamp(1.5rem,3vw,2.2rem);color:var(--or);margin:0 0 .6rem;line-height:1.4}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:clamp(70px,9vw,120px) 0 0;border-top:2px dashed var(--line);border-bottom:2px dashed var(--line)}
+.facts div{padding:1.4rem 1rem;text-align:center}
+.facts div + div{border-left:2px dashed var(--line)}
+.facts b{display:block;font-family:var(--f-la);font-weight:700;font-size:clamp(2.4rem,4.6vw,3.4rem);line-height:1;color:var(--or)}
+.facts b small{font-family:var(--f-tx);font-size:.9rem;color:var(--ink);margin-left:.2rem}
+.facts span{display:block;font-size:.86rem;color:var(--mut);margin-top:.4rem}
+@media (max-width:860px){.in-g{grid-template-columns:1fr}.in-ph{margin-bottom:10%}}
+@media (max-width:560px){.facts{grid-template-columns:1fr}.facts div + div{border-left:0;border-top:2px dashed var(--line)}}
+
+/* morning */
+.mor{background:var(--yel);position:relative}
+.mor .lab{color:var(--ink)}
+.mor .lead{color:#5b4632}
+.mor-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:1.2rem}
+.clock{display:flex;align-items:center;gap:.8rem;background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:8px;font-weight:700}
+.clock b{font-family:var(--f-la);font-size:1.7rem;line-height:1;color:var(--yel)}
+.ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:clamp(32px,4vw,52px);counter-reset:m}
+.ms article{background:#fff;border-radius:12px;overflow:hidden;box-shadow:4px 4px 0 var(--ink);display:flex;flex-direction:column}
+.ms img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.ms .tx{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.ms h3{font-family:var(--f-hd);font-weight:400;font-size:1.25rem;margin:0;line-height:1.5;display:flex;gap:.6rem;align-items:baseline}
+.ms h3::before{counter-increment:m;content:counter(m);font-family:var(--f-la);font-weight:700;font-size:1.6rem;color:var(--or)}
+.ms p{margin:.4rem 0 .9rem;font-size:.88rem;color:var(--mut);line-height:1.8}
+.ms .pr{margin-top:auto;display:flex;justify-content:space-between;align-items:baseline;border-top:2px dashed var(--line);padding-top:.7rem;font-size:.82rem;font-weight:700}
+.ms .pr .yen{color:var(--or)}
+.mo-x{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);margin-top:clamp(36px,5vw,60px);align-items:start}
+.mo-x ul{list-style:none;margin:0;padding:0}
+.mo-x li{display:flex;justify-content:space-between;gap:1rem;padding:.6rem 0;border-bottom:2px dotted rgba(58,42,31,.3)}
+.mo-x li b{font-weight:700}
+.mo-x .yen{font-size:1.35em}
+.mo-n{display:flex;gap:1rem;align-items:center;background:#fff;border-radius:12px;padding:1rem;box-shadow:4px 4px 0 var(--ink)}
+.mo-n img{width:120px;border-radius:8px;flex:none}
+.mo-n p{margin:0;font-size:.9rem;line-height:1.8}
+.mo-n strong{color:#c0392b}
+@media (max-width:860px){.ms{grid-template-columns:1fr}.ms article{display:grid;grid-template-columns:42% minmax(0,1fr)}.ms img{height:100%;aspect-ratio:auto}.mo-x{grid-template-columns:1fr}}
+@media (max-width:480px){.ms article{grid-template-columns:1fr}.ms img{aspect-ratio:3/2}}
+
+/* food */
+.fd-g{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(36px,6vw,90px);margin-top:clamp(32px,4vw,56px);align-items:start}
+.fd-main img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.fd-main h3{font-family:var(--f-hd);font-weight:400;font-size:1.4rem;margin:1.1rem 0 0;display:flex;justify-content:space-between;gap:1rem;align-items:baseline}
+.fd-main h3 .yen{color:var(--or)}
+.fd-main p{margin:.3rem 0 0;color:var(--mut);font-size:.9rem}
+.kid{background:#fff;border:3px solid var(--ink);border-radius:14px;padding:clamp(18px,2.6vw,30px);position:relative}
+.kid::before{content:"for kids";position:absolute;top:-22px;left:18px;font-family:var(--f-la);font-weight:700;font-size:1.6rem;color:var(--or);background:var(--cr);padding:0 .4em;line-height:1.4;transform:rotate(-4deg)}
+.kid h3{font-family:var(--f-hd);font-weight:400;font-size:1.35rem;margin:0 0 .8rem}
+.kid-ph{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:1rem}
+.kid-ph img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.kid ul{list-style:none;margin:0;padding:0}
+.kid li{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:2px dotted var(--line);font-size:.95rem}
+.kid li small{color:var(--mut);font-size:.78rem;margin-left:.4rem}
+.kid .yen{font-size:1.3em;color:var(--or)}
+@media (max-width:860px){.fd-g{grid-template-columns:1fr}}
+
+/* cafe */
+.cafe{background:var(--cr2)}
+.cf-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,90px);margin-top:clamp(32px,4vw,56px);align-items:start}
+.cf-l{list-style:none;margin:0;padding:0;border-top:3px solid var(--ink)}
+.cf-l li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.75rem 0;border-bottom:2px dotted rgba(58,42,31,.25)}
+.cf-l li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--or);margin-right:-.4rem;align-self:center}
+.cf-l li b{flex:1;font-weight:500}
+.cf-l .yen{font-size:1.3em}
+.cf-n{font-size:.84rem;color:var(--mut);margin:1rem 0 0}
+.mos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.mos figure{margin:0;border-radius:10px;overflow:hidden;position:relative;background:#fff}
+.mos img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.mos .w2{grid-column:span 2;grid-row:span 2}
+.mos .w2 img{aspect-ratio:auto;height:100%}
+.mos figcaption{position:absolute;left:8px;bottom:8px;background:rgba(255,255,255,.92);font-size:.75rem;font-weight:700;padding:.1em .6em;border-radius:4px}
+@media (max-width:860px){.cf-g{grid-template-columns:1fr}.mos{order:-1}}
+@media (max-width:480px){.mos{grid-template-columns:repeat(2,minmax(0,1fr))}.mos .w2{grid-row:auto}}
+
+/* christmas box */
+.xm{background:#2e5b3a;color:#f6efe3;position:relative;overflow:hidden}
+.xm .lab{color:var(--yel)}
+.xm .lead{color:#d3dccb}
+.snow{position:absolute;inset:0;pointer-events:none}
+.snow i{position:absolute;width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.55)}
+.xm-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,5vw,80px);margin-top:clamp(32px,4vw,52px);align-items:start;position:relative}
+.pick p.q{margin:0 0 .8rem;font-weight:700}
+.pick p.q span{color:var(--yel)}
+.pk{list-style:none;margin:0;padding:0;border-top:2px solid rgba(255,255,255,.25)}
+.pk li{border-bottom:2px solid rgba(255,255,255,.12)}
+.pk label{display:flex;align-items:center;gap:1rem;padding:.85rem .2rem;cursor:pointer;min-height:56px}
+.pk input{position:absolute;opacity:0;pointer-events:none}
+.pk .bx{width:30px;height:30px;border:2px solid #fff;border-radius:6px;flex:none;display:grid;place-items:center;font-family:var(--f-la);font-weight:700;font-size:1.3rem;transition:background .2s,border-color .2s,color .2s}
+.pk input:checked + .bx{background:var(--yel);border-color:var(--yel);color:var(--ink)}
+.pk input:focus-visible + .bx{outline:3px solid var(--yel);outline-offset:3px}
+.pk input:disabled + .bx{opacity:.35}
+.pk input:disabled ~ .t{opacity:.45}
+.box{background:#fffaf2;color:var(--ink);border-radius:14px;padding:clamp(20px,3vw,32px);box-shadow:5px 5px 0 #173322}
+.box h3{font-family:var(--f-hd);font-weight:400;font-size:1.3rem;margin:0;display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+.box h3 .yen{color:#c0392b}
+.slots{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:8px}
+.slots li{display:flex;align-items:center;gap:.8rem;min-height:52px;border:2px dashed var(--line);border-radius:8px;padding:.4rem .9rem;font-weight:700}
+.slots li b{font-family:var(--f-la);font-size:1.5rem;color:var(--or);width:1.2em}
+.slots li.on{border-style:solid;border-color:var(--or);background:var(--cr2)}
+.slots li span:empty::before{content:"まだ選ばれていません";font-weight:400;color:var(--mut);font-size:.86rem}
+.box .msg{margin:1rem 0 0;font-size:.88rem;min-height:1.6em}
+.xm-o{list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,40px);position:relative}
+.xm-o li{border-top:2px solid rgba(255,255,255,.25);padding:1rem 0}
+.xm-o b{display:block;font-family:var(--f-hd);font-weight:400;font-size:1.15rem}
+.xm-o .yen{color:var(--yel)}
+.xm-o p{margin:.3rem 0 0;font-size:.84rem;color:#d3dccb;line-height:1.8}
+.xm-d{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin-top:1.6rem;font-weight:700;position:relative}
+.xm-d span{border-bottom:3px solid var(--yel)}
+@media (max-width:860px){.xm-g{grid-template-columns:1fr}.xm-o{grid-template-columns:1fr}}
+
+/* town */
+.tw-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);margin-top:clamp(32px,4vw,56px);align-items:center}
+.tw-g img{width:100%;border-radius:12px;background:#fff}
+.tw-l{list-style:none;margin:1.4rem 0 0;padding:0}
+.tw-l li{padding:.9rem 0;border-bottom:2px dashed var(--line)}
+.tw-l b{display:block;font-family:var(--f-hd);font-weight:400;font-size:1.1rem;color:var(--or)}
+.tw-l span{font-size:.9rem;color:var(--mut)}
+@media (max-width:860px){.tw-g{grid-template-columns:1fr}}
+
+/* info */
+.inf{background:var(--or);color:#fff}
+.inf .lab{color:var(--yel)}
+.if-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,90px);margin-top:clamp(32px,4vw,56px);align-items:start}
+.info{margin:0;display:grid;grid-template-columns:6.5em minmax(0,1fr);border-top:2px solid rgba(255,255,255,.6)}
+.info dt,.info dd{margin:0;padding:.85rem 0;border-bottom:2px dotted rgba(255,255,255,.35)}
+.info dt{font-weight:700}
+.info dd small{display:block;font-size:.8rem;color:#ffe2cb;line-height:1.7}
+.bigtel{display:block;font-family:var(--f-la);font-weight:700;font-size:clamp(2.6rem,5vw,3.6rem);text-decoration:none;line-height:1.1;margin:1.6rem 0 .3rem}
+.inf .today{box-shadow:3px 3px 0 var(--orD);margin-top:.4rem}
+.gmap{aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--orD);border:5px solid #fff}
+.gmap iframe{width:100%;height:100%;border:0;display:block}
+@media (max-width:860px){.if-g{grid-template-columns:1fr}}
+
+.ft{background:var(--ink);color:#d9c9b8;padding-block:56px calc(36px + env(safe-area-inset-bottom,0px));font-size:.86rem}
+.ft-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem 2rem}
+.ft b{font-family:var(--f-la);font-size:2rem;color:#fff}
+.ft p{margin:.3rem 0 0}
+.ft .dis{flex-basis:100%;margin:1.2rem 0 0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.15);font-size:.78rem;line-height:1.9;color:#a8988a}
+
+.js [data-rv]{opacity:0}
+@media (prefers-reduced-motion:reduce){.js [data-rv]{opacity:1}}
+@media (max-width:380px){.h2{font-size:1.5rem;letter-spacing:.03em}.h1{font-size:1.9rem;letter-spacing:.02em}}
+</style>
+</head>
+<body>
+
+<header class="hd top" id="hd">
+  <div class="hd-in">
+    <a class="logo" href="#top" aria-label="オレンジテーブル トップへ"><i aria-hidden="true"></i><span><b>Orange Table</b><small>みんなの食堂</small></span></a>
+    <nav class="hd-l" aria-label="ページ内"><a href="#morning">モーニング</a><a href="#food">お食事</a><a href="#cafe">カフェ</a><a href="#xmas">クリスマス</a><a href="#town">オレンジタウン</a><a href="#info">営業時間</a></nav>
+    <a class="htel" href="tel:0429367563">04-2936-7563</a>
+    <button class="burger" id="burger" aria-label="メニュー" aria-controls="np" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="np" id="np" role="dialog" aria-modal="true" aria-label="メニュー">
+  <div class="np-bg"></div>
+  <div class="np-in">
+    <div class="np-top"><b>Orange Table</b><button class="np-x" id="npX" aria-label="閉じる"></button></div>
+    <div class="wrap">
+      <ul>
+        <li><a href="#about">みんなの食堂<small>about</small></a></li>
+        <li><a href="#morning">モーニング<small>morning</small></a></li>
+        <li><a href="#food">お食事・おこさま<small>food</small></a></li>
+        <li><a href="#cafe">カフェメニュー<small>cafe</small></a></li>
+        <li><a href="#xmas">クリスマスのご予約<small>christmas</small></a></li>
+        <li><a href="#town">オレンジタウン<small>town</small></a></li>
+        <li><a href="#info">営業時間・アクセス<small>info</small></a></li>
+      </ul>
+      <div class="np-info">
+        <p>ご予約・お問い合わせ</p>
+        <a href="tel:0429367563">04-2936-7563</a>
+        <p>所沢市西狭山ヶ丘1-2475-1　無料駐車場40台</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+
+<section class="hero" aria-labelledby="h1">
+  <div class="wrap hero-t">
+    <p class="k">Orange Table</p>
+    <h1 class="h1" id="h1" data-split><span class="w">楽しく！</span><span class="w">おいしく！</span></h1>
+    <p class="s">小さなお子さまからご高齢の方まで。この地域に暮らす、みんなの食堂です。</p>
+    <p class="today" id="today"><i></i><span>平日 9:00〜16:00</span></p>
+  </div>
+  <div class="car" aria-roledescription="スライド" aria-label="お店と料理の写真">
+    <div class="car-t" id="carT">
+      <figure style="--r:-1deg"><div class="ph"><img src="img/hall.webp" width="1600" height="901" alt="木のテーブルとカラフルな椅子が並ぶ明るい店内" fetchpriority="high"></div><figcaption>店内テーブル席 28席</figcaption></figure>
+      <figure style="--r:1deg"><div class="ph"><img src="img/m1.webp" width="663" height="440" alt="厚切りトーストにバター、サラダとヨーグルトのモーニング"></div><figcaption>モーニング ¥650</figcaption></figure>
+      <figure style="--r:-1deg"><div class="ph"><img src="img/pasta.webp" width="1200" height="900" alt="ナスのボロネーゼ"></div><figcaption>ナスのボロネーゼ</figcaption></figure>
+      <figure style="--r:1deg"><div class="ph"><img src="img/kids2.webp" width="1200" height="900" alt="木のプレートに盛ったおこさまランチ"></div><figcaption>おこさまランチ</figcaption></figure>
+      <figure style="--r:-1deg"><div class="ph"><img src="img/croffle.webp" width="900" height="1200" alt="クロッフルとホイップクリーム" style="object-position:50% 45%"></div><figcaption>クロッフル</figcaption></figure>
+    </div>
+    <div class="car-ctl"><button type="button" id="carP" aria-label="前の写真"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3 5 8l5 5"/></svg></button><button type="button" id="carN" aria-label="次の写真"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 3 5 5-5 5"/></svg></button></div>
+  </div>
+</section>
+
+<section class="sec" id="about" aria-labelledby="abH">
+  <div class="wrap">
+    <div class="in-g">
+      <div>
+        <p class="lab">about</p>
+        <h2 class="h2" id="abH" data-split><span class="w">みんなが自然に</span><span class="w">つながれる場所。</span></h2>
+        <p class="lead">わかさ食堂 OrangeTable は、この地域に暮らすみんなの食堂です。小さなお子さまからご高齢の方まで、さまざまな世代の方と、わかさクリニックの職員も集います。</p>
+        <p class="lead">ゆっくりお食事の方も、ちょっとひと息つきたい方も、気軽にお立ち寄りください。コーヒーやドリンクはテイクアウトもできます。</p>
+      </div>
+      <div class="in-ph" data-rv>
+        <img class="a" src="img/hall2.webp" width="1600" height="901" alt="ペンダントライトが下がる、窓の大きな客席" loading="lazy">
+        <img class="b" src="img/front.webp" width="900" height="506" alt="オレンジタウンの外観" loading="lazy">
+      </div>
+    </div>
+    <div class="facts" id="facts">
+      <div><b>28<small>席</small></b><span>店内のテーブル席<br>テラス席も8席</span></div>
+      <div><b>40<small>台</small></b><span>無料駐車場<br>（オレンジタウン）</span></div>
+      <div><b>12<small>名〜</small></b><span>パーティーのご予約を<br>承ります</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="mor sec" id="morning" aria-labelledby="moH">
+  <div class="wrap">
+    <div class="mor-h">
+      <div><p class="lab">good morning</p><h2 class="h2" id="moH" data-split><span class="w">朝のひとときに、</span><span class="w">ほっとする贅沢を。</span></h2></div>
+      <p class="clock"><span>平日限定</span><b>9:00 - 11:00</b></p>
+    </div>
+    <p class="lead">2026年10月14日にはじまった、選べるモーニングセット。パンは狭山ヶ丘の人気店「ロコパン」さんから。コーヒーは UCC のグランゼストロングコーヒー豆を使っています。</p>
+    <div class="ms">
+      <article data-rv><img src="img/m1.webp" width="663" height="440" alt="厚切りトーストにバター、ヨーグルトとサラダ" loading="lazy"><div class="tx"><h3>モーニングセット</h3><p>香ばしく焼き上げた厚切りトーストにバターをのせて。サラダとヨーグルトを添えた、シンプルなモーニング。</p><div class="pr"><span>HOT / ICE コーヒー付</span><span class="yen">¥650</span></div></div></article>
+      <article data-rv><img src="img/m2.webp" width="663" height="440" alt="トーストととろっとしたたまご" loading="lazy"><div class="tx"><h3>とろたまモーニングセット</h3><p>香ばしいトーストに、とろっとたまごを添えました。サラダと一緒に、満足感たっぷり。</p><div class="pr"><span>HOT / ICE コーヒー付</span><span class="yen">¥650</span></div></div></article>
+      <article data-rv><img src="img/m3.webp" width="663" height="440" alt="たまごサラダをのせて焼いたトースト" loading="lazy"><div class="tx"><h3>たまごトーストモーニングセット</h3><p>ふんわりたまごサラダをたっぷりのせて焼き上げた、食べ応えのあるトースト。</p><div class="pr"><span>HOT / ICE コーヒー付</span><span class="yen">¥650</span></div></div></article>
+    </div>
+    <div class="mo-x">
+      <div class="mo-n" data-rv><img src="img/coffee.webp" width="346" height="224" alt="ホットコーヒーとアイスコーヒー" loading="lazy"><p>セットのコーヒーは、<strong>おかわり1杯まで無料</strong>です。<br>チラシをお持ちいただくと100円引き（2026年12月25日まで）。</p></div>
+      <ul data-rv>
+        <li><b>ハッシュドポテト</b><span class="yen">¥250</span></li>
+        <li><b>コーヒー HOT / ICE</b><span class="yen">¥430</span></li>
+        <li><b>紅茶 HOT / ICE</b><span class="yen">¥400</span></li>
+        <li><b>ミルク HOT / ICE</b><span class="yen">¥380</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="food" aria-labelledby="fdH">
+  <div class="wrap">
+    <p class="lab">lunch &amp; kids</p>
+    <h2 class="h2" id="fdH" data-split><span class="w">お昼ごはんも、</span><span class="w">家族そろって。</span></h2>
+    <div class="fd-g">
+      <div class="fd-main" data-rv>
+        <img src="img/pasta.webp" width="1200" height="900" alt="ナスのボロネーゼ" loading="lazy">
+        <h3>ナスのボロネーゼ<span class="yen">¥850</span></h3>
+        <p>季節ごとに新しいメニューも登場します。お惣菜の予約販売も承っています。</p>
+      </div>
+      <div class="kid" data-rv>
+        <h3>おこさまメニュー</h3>
+        <div class="kid-ph"><img src="img/kids2.webp" width="1200" height="900" alt="おこさまランチ" loading="lazy"><img src="img/kids.webp" width="1200" height="900" alt="おこさまカレー" loading="lazy"><img src="img/udon.webp" width="900" height="1200" alt="おこさまうどん" loading="lazy"></div>
+        <ul>
+          <li><span>おこさまランチ<small>プチデザートつき</small></span><span class="yen">¥600</span></li>
+          <li><span>おこさまカレー<small>プチデザートつき</small></span><span class="yen">¥600</span></li>
+          <li><span>おこさまうどん</span><span class="yen">¥400</span></li>
+          <li><span>ポテト</span><span class="yen">¥220</span></li>
+          <li><span>とりのたつた</span><span class="yen">¥200</span></li>
+          <li><span>バナナミルク</span><span class="yen">¥400</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cafe sec" id="cafe" aria-labelledby="cfH">
+  <div class="wrap">
+    <p class="lab">cafe time</p>
+    <h2 class="h2" id="cfH" data-split><span class="w">おやつの時間は、</span><span class="w">ラテとクロッフルで。</span></h2>
+    <div class="cf-g">
+      <div data-rv>
+        <ul class="cf-l">
+          <li><b>クロッフル（単品）</b><span class="yen">¥650</span></li>
+          <li><b>ほうじ茶ラテ</b><span class="yen">¥380</span></li>
+          <li><b>黒糖きなこラテ</b><span class="yen">¥510</span></li>
+          <li><b>キャラメルラテ</b><span class="yen">¥500</span></li>
+          <li><b>ハニーカフェラテ</b><span class="yen">¥500</span></li>
+          <li><b>コーヒーゼリーラテ</b><span class="yen">¥500</span></li>
+          <li><b>いちごミルク</b><span class="yen">¥500</span></li>
+          <li><b>ブラッドオレンジレモネード</b><span class="yen">¥470</span></li>
+          <li><b>クリームソーダ “モヒートゼリー入り”</b><span class="yen">¥420</span></li>
+          <li><b>アイスクリーム（選べるソース）</b><span class="yen">¥300</span></li>
+        </ul>
+        <p class="cf-n">価格はすべて税込です。ドリンクはテイクアウトもできます。季節限定のメニューもあります。</p>
+      </div>
+      <div class="mos" id="mos">
+        <figure class="w2"><img src="img/croffle.webp" width="900" height="1200" alt="クロッフルとホイップクリーム" loading="lazy"><figcaption>クロッフル</figcaption></figure>
+        <figure><img src="img/d6.webp" width="700" height="933" alt="ブラッドオレンジレモネード" loading="lazy"><figcaption>レモネード</figcaption></figure>
+        <figure><img src="img/d5.webp" width="700" height="934" alt="緑色のクリームソーダ" loading="lazy"><figcaption>クリームソーダ</figcaption></figure>
+        <figure><img src="img/d1.webp" width="700" height="933" alt="テラスで飲むアイスラテ" loading="lazy"></figure>
+        <figure><img src="img/d7.webp" width="700" height="933" alt="ホイップをのせたラテ" loading="lazy"></figure>
+        <figure class="w2"><img src="img/ice.webp" width="1200" height="900" alt="ソースを選べるアイスクリーム" loading="lazy"><figcaption>アイスクリーム</figcaption></figure>
+        <figure><img src="img/d4.webp" width="700" height="933" alt="カップに入ったホイップのドリンク" loading="lazy"></figure>
+        <figure><img src="img/d3.webp" width="700" height="934" alt="ホイップをのせたアイスドリンク" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="xm sec" id="xmas" aria-labelledby="xmH">
+  <div class="snow" id="snow" aria-hidden="true"></div>
+  <div class="wrap" style="position:relative">
+    <p class="lab">Christmas selection 2026</p>
+    <h2 class="h2" id="xmH" data-split><span class="w">クリスマスの食卓に、</span><span class="w">オレンジテーブルのお惣菜。</span></h2>
+    <p class="lead">クリスマス仕様のかわいいBOXにお入れします。パーティーのお土産にも。ご予約はお電話か、店頭の予約用紙で承ります。</p>
+    <div class="xm-g">
+      <div class="pick" data-rv>
+        <p class="q">選べる3種のクリスマスBOX　<span id="pkN">あと3つ選べます</span></p>
+        <ul class="pk" id="pk">
+          <li><label><input type="checkbox" value="骨なしフライドチキン 1P"><span class="bx">1</span><span class="t">骨なしフライドチキン 1P</span></label></li>
+          <li><label><input type="checkbox" value="プチころクリスピーチキン"><span class="bx">2</span><span class="t">プチころクリスピーチキン</span></label></li>
+          <li><label><input type="checkbox" value="フライドポテト"><span class="bx">3</span><span class="t">フライドポテト</span></label></li>
+          <li><label><input type="checkbox" value="チキンナゲット"><span class="bx">4</span><span class="t">チキンナゲット</span></label></li>
+          <li><label><input type="checkbox" value="オニオンリング"><span class="bx">5</span><span class="t">オニオンリング</span></label></li>
+        </ul>
+      </div>
+      <div class="box" data-rv>
+        <h3>あなたのクリスマスBOX<span class="yen">¥1,300</span></h3>
+        <ol class="slots" id="slots"><li><b>1</b><span></span></li><li><b>2</b><span></span></li><li><b>3</b><span></span></li></ol>
+        <p class="msg" id="pkMsg" aria-live="polite">お好きなものを3つお選びください（同じものは選べません）。</p>
+        <a class="btn o" href="tel:0429367563">電話で予約する</a>
+      </div>
+    </div>
+    <ul class="xm-o">
+      <li data-rv><b>クリスマスローストチキン</b><span class="yen">¥1,200</span><p>1本入。2本入は ¥1,900。香ばしく焼き上げて、彩り豊かなグリル野菜を添えて。</p></li>
+      <li data-rv><b>Orangetable オリジナルサラダ</b><span class="yen">¥1,000</span><p>アボカド、鶏むね肉、5種の豆。ドレッシングは、すりおろし野菜・ナッツ・シーザーから選べます。</p></li>
+      <li data-rv><b>クロッフルクリスマスBOX</b><span class="yen">¥1,500</span><p>大人気のクロッフルを、クリスマス限定のBOXにしました。</p></li>
+    </ul>
+    <p class="xm-d"><span>販売期間 12/7（月）〜 12/25（金）</span><span>ご予約締切 12/18（金）</span></p>
+  </div>
+</section>
+
+<section class="sec" id="town" aria-labelledby="twH">
+  <div class="wrap">
+    <p class="lab">Orange Town</p>
+    <h2 class="h2" id="twH" data-split><span class="w">オレンジタウンの、</span><span class="w">1階にあります。</span></h2>
+    <div class="tw-g">
+      <img src="img/floor.webp" width="1200" height="827" alt="オレンジタウン1階のフロアマップ。エントランスホールの奥にオレンジテーブル" loading="lazy" data-rv>
+      <div data-rv>
+        <p class="lead" style="margin-top:0">「お互いに、支えあって生きてゆく所沢へ。」わかさクリニックグループがつくった、地域のだれもが使えるコミュニティスペースです。クリニックに通っている方に限らず、どなたでもご利用いただけます。</p>
+        <ul class="tw-l">
+          <li><b>カフェ＆レストラン オレンジテーブル</b><span>食事とドリンク。テラス席、パーティーのご予約も。</span></li>
+          <li><b>イベントルーム</b><span>一緒に楽しんだり、学んだり。いろいろなイベントを開いています。</span></li>
+          <li><b>委託販売</b><span>作家さんの手作り小物やお洋服を、店内で販売しています。</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="inf sec" id="info" aria-labelledby="ifH">
+  <div class="wrap">
+    <p class="lab">information</p>
+    <h2 class="h2" id="ifH" data-split><span class="w">狭山ヶ丘駅から、</span><span class="w">歩いて10分。</span></h2>
+    <div class="if-g">
+      <div>
+        <dl class="info">
+          <dt>店名</dt><dd>オレンジテーブル（オレンジタウン 1F）</dd>
+          <dt>営業時間</dt><dd>平日 9:00〜16:00<small>モーニングは平日 9:00〜11:00</small>土曜 10:00〜16:00</dd>
+          <dt>お休み</dt><dd>日曜・祝日、年末年始など</dd>
+          <dt>座席</dt><dd>店内テーブル席 28席・テラス席 8席</dd>
+          <dt>住所</dt><dd>〒359-1163 埼玉県所沢市西狭山ヶ丘1-2475-1</dd>
+          <dt>アクセス</dt><dd>西武池袋線「狭山ヶ丘駅」から徒歩10分</dd>
+          <dt>駐車場</dt><dd>無料駐車場 40台</dd>
+        </dl>
+        <a class="bigtel" href="tel:0429367563">04-2936-7563</a>
+        <p class="today" id="today2"><i></i><span></span></p>
+      </div>
+      <div class="gmap" id="gmap" data-src="https://maps.google.com/maps?q=%E6%89%80%E6%B2%A2%E5%B8%82%E8%A5%BF%E7%8B%AD%E5%B1%B1%E3%83%B6%E4%B8%981-2475-1&z=16&output=embed"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-in">
+    <div><b>Orange Table</b><p>埼玉県所沢市西狭山ヶ丘1-2475-1 オレンジタウン1F　<span class="w">TEL 04-2936-7563</span></p></div>
+    <p>運営：オレンジタウン（わかさクリニックグループ）</p>
+    <p class="dis">このページは、オレンジタウン公式サイトの文章と写真をもとにした、非公式のデザイン提案（デモ）です。お店とは関係のない第三者が作りました。営業時間・料金・期間限定メニューは変わっている場合があります。ご来店の前に、お電話でご確認ください。</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script>
+(function(){
+  "use strict";
+  var G = window.gsap, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches, MOB = matchMedia("(max-width:760px)").matches;
+  var $ = function(s, r){ return (r || document).querySelector(s); }, $$ = function(s, r){ return [].slice.call((r || document).querySelectorAll(s)); };
+  var hd = $("#hd"), hero = $(".hero"), lenis = null;
+
+  if (G && window.Lenis && !reduce){
+    lenis = new Lenis({lerp: .14, smoothWheel: true});
+    var lastDir = 0;
+    addEventListener("wheel", function(e){
+      var d = e.deltaY > 0 ? 1 : e.deltaY < 0 ? -1 : 0;
+      if (d && lastDir && d !== lastDir) lenis.targetScroll = lenis.animatedScroll + (lenis.velocity || 0) * 2;
+      if (d) lastDir = d;
+    }, {passive: true, capture: true});
+    lenis.on("scroll", tick);
+    G.ticker.add(function(t){ lenis.raf(t * 1000); });
+    G.ticker.lagSmoothing(0);
+  }
+  addEventListener("scroll", tick, {passive: true});
+  addEventListener("resize", tick);
+
+  /* menu */
+  var np = $("#np"), burger = $("#burger");
+  function openMenu(){ np.classList.add("open"); burger.setAttribute("aria-expanded", "true"); if (lenis) lenis.stop(); document.documentElement.style.overflow = "hidden"; setTimeout(function(){ $("#npX").focus(); }, 60); }
+  function closeMenu(){ if (!np.classList.contains("open")) return; np.classList.remove("open"); burger.setAttribute("aria-expanded", "false"); if (lenis) lenis.start(); document.documentElement.style.overflow = ""; burger.focus({preventScroll: true}); }
+  burger.addEventListener("click", openMenu);
+  $("#npX").addEventListener("click", closeMenu);
+  addEventListener("keydown", function(e){ if (e.key === "Escape") closeMenu(); });
+  $$('a[href^="#"]').forEach(function(a){
+    a.addEventListener("click", function(e){
+      var id = a.getAttribute("href"), el = id.length > 1 && id !== "#top" ? $(id) : null;
+      if (id !== "#top" && !el) return;
+      e.preventDefault();
+      var wasOpen = np.classList.contains("open"); closeMenu();
+      var off = -hd.offsetHeight + 1;
+      setTimeout(function(){
+        if (lenis) lenis.scrollTo(el || 0, {offset: el ? off : 0, duration: 1.2});
+        else scrollTo({top: el ? el.getBoundingClientRect().top + scrollY + off : 0, behavior: reduce ? "auto" : "smooth"});
+      }, wasOpen ? 350 : 0);
+    });
+  });
+
+  /* letters */
+  $$("[data-split]").forEach(function(h){
+    (function walk(n){
+      [].slice.call(n.childNodes).forEach(function(c){
+        if (c.nodeType === 3){
+          var f = document.createDocumentFragment();
+          c.textContent.split("").forEach(function(ch){ var s = document.createElement("span"); s.className = "ch"; s.textContent = ch; f.appendChild(s); });
+          n.replaceChild(f, c);
+        } else if (c.nodeType === 1 && c.tagName !== "BR") walk(c);
+      });
+    })(h);
+    h.setAttribute("aria-label", h.textContent);
+  });
+
+  /* open now? weekdays 9-16, Saturday 10-16, closed Sun & holidays (holidays not checked) */
+  (function(){
+    var d = new Date(), w = d.getDay(), m = d.getHours() * 60 + d.getMinutes();
+    var open = w >= 1 && w <= 5 ? [540, 960] : w === 6 ? [600, 960] : null;
+    var on = open && m >= open[0] && m < open[1], morning = w >= 1 && w <= 5 && m >= 540 && m < 660;
+    var txt = !open ? "本日は日曜日のためお休みです" : on ? (morning ? "ただいまモーニングの時間です（11:00まで）" : "ただいま営業中です（16:00まで）") : (m < open[0] ? "本日は " + (w === 6 ? "10:00" : "9:00") + " から営業します" : "本日の営業は終了しました");
+    ["#today", "#today2"].forEach(function(s){ var o = $(s); o.classList.toggle("off", !on); $("span", o).textContent = txt; });
+  })();
+
+  /* christmas box: pick 3 different items */
+  (function(){
+    var bs = $$("#pk input"), slots = $$("#slots li"), n = $("#pkN"), msg = $("#pkMsg"), order = [];
+    function upd(){
+      slots.forEach(function(li, i){ var v = order[i] || ""; li.classList.toggle("on", !!v); $("span", li).textContent = v; });
+      var left = 3 - order.length;
+      bs.forEach(function(b){ b.disabled = !b.checked && left === 0; });
+      n.textContent = left ? "あと" + left + "つ選べます" : "3つ選びました";
+      msg.textContent = left ? "お好きなものを3つお選びください（同じものは選べません）。" : "この組み合わせで ¥1,300（税込）。お電話でお伝えください。";
+    }
+    bs.forEach(function(b){ b.addEventListener("change", function(){
+      if (b.checked){ order.push(b.value); var li = slots[order.length - 1]; if (G && !reduce) G.fromTo(li, {scale: .94}, {scale: 1, duration: .45, ease: "back.out(3)"}); }
+      else order = order.filter(function(v){ return v !== b.value; });
+      upd();
+    }); });
+    upd();
+  })();
+
+  /* one-way motion */
+  var items = [];
+  function oneWay(el, tl, line){ tl.pause(0); items.push({el: el, tl: tl, line: line || .88, on: false}); }
+  function tick(){
+    var vh = innerHeight;
+    for (var i = 0; i < items.length; i++){
+      var it = items[i], top = it.el.getBoundingClientRect().top;
+      if (!it.on && top < vh * it.line){ it.on = true; it.tl.restart(true); }
+      else if (it.on && top > vh + 40){ it.on = false; it.tl.pause(0); }
+    }
+    var past = hero.getBoundingClientRect().bottom < hd.offsetHeight;
+    hd.classList.toggle("sc", past);
+    hd.classList.toggle("top", !past);
+  }
+
+  if (G && !reduce){
+    var KY = MOB ? .55 : 1;
+    $$("[data-split]").forEach(function(h){
+      oneWay(h, G.timeline().fromTo(h.querySelectorAll(".ch"), {opacity: 0, y: 26 * KY, rotate: -8}, {opacity: 1, y: 0, rotate: 0, duration: .6, ease: "back.out(2.4)", stagger: .04}), .9);
+    });
+    $$("[data-rv]").forEach(function(el){
+      oneWay(el, G.timeline().fromTo(el, {opacity: 0, y: 34 * KY}, {opacity: 1, y: 0, duration: .9, ease: "power3.out"}), .9);
+    });
+    [".ms", ".xm-o", ".xm-g", ".fd-g", ".cf-g"].forEach(function(sel){
+      var box = $(sel); if (!box) return;
+      items.forEach(function(it){ if (it.el.parentNode === box){ var n = [].indexOf.call(box.children, it.el); it.tl.delay(n * (MOB ? .06 : .12)); } });
+    });
+    // facts: numbers count up
+    oneWay($("#facts"), (function(){ var tl = G.timeline(); $$("#facts b").forEach(function(b, i){ var tn = b.firstChild, to = +tn.textContent, o = {v: 0}; tl.fromTo(o, {v: 0}, {v: to, duration: 1.2, ease: "power2.out", onUpdate: function(){ tn.textContent = Math.round(o.v); }}, i * .12); }); return tl; })(), .85);
+    // drink photos pop in one by one
+    oneWay($("#mos"), G.timeline().fromTo($$("#mos figure"), {opacity: 0, scale: .9, rotate: function(i){ return i % 2 ? 3 : -3; }}, {opacity: 1, scale: 1, rotate: 0, duration: .7, ease: "back.out(1.8)", stagger: .06}), .85);
+    // snow
+    var sn = $("#snow"); for (var s = 0; s < (MOB ? 14 : 26); s++){ var f = document.createElement("i"); f.style.left = (Math.random() * 100) + "%"; f.style.top = "-10px"; sn.appendChild(f); G.to(f, {y: "random(500,1100)", x: "random(-40,40)", opacity: 0, duration: "random(7,13)", ease: "none", repeat: -1, delay: Math.random() * 8}); }
+  } else {
+    $$("[data-rv]").forEach(function(el){ el.style.opacity = 1; });
+  }
+
+  /* map loads only when near */
+  var gm = $("#gmap"), mapOn = false;
+  function loadMap(){ if (mapOn) return; mapOn = true; var f = document.createElement("iframe"); f.title = "オレンジタウンの地図"; f.loading = "lazy"; f.referrerPolicy = "no-referrer-when-downgrade"; f.src = gm.getAttribute("data-src"); gm.appendChild(f); }
+  if ("IntersectionObserver" in window){ new IntersectionObserver(function(es, io){ if (es[0].isIntersecting){ loadMap(); io.disconnect(); } }, {rootMargin: "600px 0px"}).observe(gm); } else loadMap();
+
+  /* hero: photos glide sideways by themselves, the current one centred */
+  (function(){
+    var t = $("#carT"), figs = $$("figure", t), n = figs.length, i = 0, timer = null;
+    // clones on both sides so the loop never shows a gap
+    figs.forEach(function(f){ var c = f.cloneNode(true); c.setAttribute("aria-hidden", "true"); $("img", c).alt = ""; $("img", c).removeAttribute("fetchpriority"); t.appendChild(c); });
+    figs.slice().reverse().forEach(function(f){ var c = f.cloneNode(true); c.setAttribute("aria-hidden", "true"); $("img", c).alt = ""; $("img", c).removeAttribute("fetchpriority"); t.insertBefore(c, t.firstChild); });
+    var all = $$("figure", t);
+    function x(k){ var f = all[k + n]; return innerWidth / 2 - (f.offsetLeft + f.offsetWidth / 2); }
+    function go(k, anim){
+      i = k;
+      if (G && !reduce && anim) G.to(t, {x: x(i), duration: 1.1, ease: "power3.inOut", onComplete: function(){ if (i >= n){ i -= n; G.set(t, {x: x(i)}); } if (i < 0){ i += n; G.set(t, {x: x(i)}); } }});
+      else { i = ((i % n) + n) % n; t.style.transform = "translateX(" + x(i) + "px)"; }
+    }
+    function loop(){ if (timer) timer.kill(); if (!G || reduce) return; timer = G.delayedCall(4.5, function(){ go(i + 1, true); loop(); }); }
+    $("#carN").addEventListener("click", function(){ go(i + 1, true); loop(); });
+    $("#carP").addEventListener("click", function(){ go(i - 1, true); loop(); });
+    addEventListener("resize", function(){ if (G) G.set(t, {x: x(i)}); else go(i); });
+    if (G){ G.set(t, {x: x(0)}); } else go(0);
+    loop();
+  })();
+
+  tick();
+  addEventListener("load", tick);
+})();
+</script>
+</body>
+</html>
